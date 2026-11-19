@@ -7,7 +7,7 @@ Jinchuan Tian, Sen Chen, Wenbin Huang, Chao Weng, Zhengwei Huang, Jiatong Shi, Y
 </p>
 
 <p align="center">
-Paper (arXiv, coming soon) · <a href="https://jctian98.github.io/longcap/">Project page</a> · <a href="docs/quickstart.md">Quickstart</a> · <a href="https://huggingface.co/JinchuanTian/LongCap-35B-A3B-FP8">Model</a> · <a href="https://huggingface.co/datasets/JinchuanTian/LongCapBench-TAC-Long">Benchmark</a>
+<a href="https://arxiv.org/abs/2611.11125">Paper (arXiv)</a> · <a href="https://jctian98.github.io/longcap/">Demo</a> · <a href="docs/quickstart.md">Quickstart</a> · <a href="https://huggingface.co/JinchuanTian/LongCap-35B-A3B-FP8">Model (FP8)</a> · <a href="https://huggingface.co/JinchuanTian/LongCap-35B-A3B">Model (BF16)</a> · <a href="https://huggingface.co/datasets/JinchuanTian/LongCapBench-TAC-Long">Benchmark</a>
 </p>
 
 <p align="center">
@@ -60,8 +60,11 @@ LongCap is a research release, intended for research use. It is not a product or
   title = {LongCap: Hour-Scale Timestamped Audio Captioning via Chunk-wise Processing},
   author = {Tian, Jinchuan and Chen, Sen and Huang, Wenbin and Weng, Chao and Huang, Zhengwei and Shi, Jiatong and Lu, Yichen and Wang, Haoran and Watanabe, Shinji and Zhou, Cong},
   year = {2026},
-  howpublished = {Preprint},
-  url = {https://jctian98.github.io/longcap/}
+  eprint = {2611.11125},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  doi = {10.48550/arXiv.2611.11125},
+  url = {https://arxiv.org/abs/2611.11125}
 }
 ```
 
